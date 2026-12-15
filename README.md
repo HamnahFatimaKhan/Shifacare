@@ -2,7 +2,7 @@
 Members:
 - Noor Ul Ain
 - Hamnah fatima Khan
-- Zulaikha Arsha 
+- Zulaikha Arshad 
 - Areeba Latif
 
 Live link:  https://shifacare-nxre-og3wy1yj5-weathered-minds.vercel.app/
