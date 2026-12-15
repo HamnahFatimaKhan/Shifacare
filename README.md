@@ -1,7 +1,12 @@
 # ShifaCare — AI Clinic Booking Assistant
-Members: _NAMES_ · Live: _LIVE LINK_  (https://shifacare-nxre-og3wy1yj5-weathered-minds.vercel.app/)
+Members:
+- Noor Ul Ain
+- Hamnah fatima Khan
+- Zulaikha Arsha 
+- Areeba Latif
 
-**Stack:** Next.js 14 (App Router, TypeScript) · Postgres (Supabase) via `pg` · OpenRouter (OpenAI-compatible) · Vercel.
+Live link:  https://shifacare-nxre-og3wy1yj5-weathered-minds.vercel.app/
+
 
 ## Features
 Login/logout (signed httpOnly cookie, role-based) · patient chat assistant (English + Roman Urdu) with mandatory Confirm/Cancel · My appointments (auto-refresh) · reception dashboard (stats, filters, change history, Reset Demo Data) · chat history in DB · emergency + privacy guards · double-booking blocked by a Postgres partial unique index + transaction.
