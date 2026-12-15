@@ -1,5 +1,5 @@
 # ShifaCare — AI Clinic Booking Assistant
-Team: _TEAM NAME_ · Members: _NAMES_ · Live: _LIVE LINK_ · Video: _VIDEO LINK_
+Members: _NAMES_ · Live: _LIVE LINK_  (https://shifacare-nxre-og3wy1yj5-weathered-minds.vercel.app/)
 
 **Stack:** Next.js 14 (App Router, TypeScript) · Postgres (Supabase) via `pg` · OpenRouter (OpenAI-compatible) · Vercel.
 
